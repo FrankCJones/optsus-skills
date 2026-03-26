@@ -146,6 +146,20 @@ and what working with OptSus looks like.
 
 ---
 
+## Community
+
+If you want help building these skills into your workflow, or just want to talk
+through what the audit turned up, the OptSus Marketing Community is the right place.
+
+Members share how they are using these tools inside their own businesses, ask
+questions, and work through the OSM method together. It is not a support ticket
+queue -- it is a community of business owners and marketers doing the same work
+you are.
+
+[Join the OptSus Marketing Community](https://optsus.com/community/)
+
+---
+
 ## Compatibility
 
 See `COMPATIBILITY.md` for notes on which platforms and tools these skills
