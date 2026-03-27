@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Post [NN] -- [Post Title] -- DRAFT</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 17px;
+      line-height: 1.75;
+      color: #222;
+      background: #f4f4f4;
+      padding: 40px 20px 80px;
+    }
+
+    .page { max-width: 780px; margin: 0 auto; }
+
+    /* ── Draft header ── */
+    .draft-header {
+      background: #fff;
+      border: 1px solid #d0d0d0;
+      border-left: 4px solid #1a5f7a;
+      border-radius: 4px;
+      padding: 20px 24px;
+      margin-bottom: 20px;
+      font-family: 'Courier New', monospace;
+      font-size: 13px;
+      color: #444;
+    }
+    .draft-header .label {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #1a5f7a;
+      margin-bottom: 12px;
+    }
+    .draft-header table { border-collapse: collapse; width: 100%; }
+    .draft-header td { padding: 3px 0; vertical-align: top; }
+    .draft-header td:first-child { color: #888; width: 140px; padding-right: 12px; white-space: nowrap; }
+    .draft-header td:last-child { color: #333; }
+
+    /* ── Copy controls ── */
+    .copy-bar {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 12px;
+    }
+    .copy-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: #1a5f7a;
+      color: #fff;
+      border: none;
+      padding: 9px 18px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      transition: background 0.15s;
+      white-space: nowrap;
+    }
+    .copy-btn:hover { background: #15506a; }
+    .copy-btn.success { background: #2e7d52; }
+    .copy-btn svg { width: 15px; height: 15px; flex-shrink: 0; }
+    .copy-hint {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 12px;
+      color: #888;
+    }
+
+    /* ── Article wrapper ── */
+    .article-wrap {
+      background: #fff;
+      border: 1px solid #d0d0d0;
+      border-radius: 4px;
+      padding: 44px 52px;
+      margin-bottom: 32px;
+      position: relative;
+    }
+
+    /* ── Article typography ── */
+    .article-content h1 {
+      font-family: Georgia, serif;
+      font-size: 28px;
+      line-height: 1.3;
+      color: #111;
+      margin-bottom: 28px;
+    }
+    .article-content h2 {
+      font-family: Georgia, serif;
+      font-size: 20px;
+      line-height: 1.35;
+      color: #111;
+      margin-top: 36px;
+      margin-bottom: 16px;
+    }
+    .article-content h3 {
+      font-family: Georgia, serif;
+      font-size: 17px;
+      color: #222;
+      margin-top: 28px;
+      margin-bottom: 12px;
+    }
+    .article-content p {
+      margin-bottom: 18px;
+      color: #222;
+    }
+    .article-content a {
+      color: #1a5f7a;
+      text-decoration: underline;
+    }
+    .article-content a:hover { color: #15506a; }
+    .article-content strong { font-weight: 700; }
+    .article-content ul, .article-content ol {
+      margin: 0 0 18px 24px;
+    }
+    .article-content li { margin-bottom: 6px; }
+
+    /* ── Appendix sections ── */
+    .appendix {
+      background: #fff;
+      border: 1px solid #d0d0d0;
+      border-radius: 4px;
+      padding: 24px 28px;
+      margin-bottom: 16px;
+    }
+    .appendix-label {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #999;
+      margin-bottom: 14px;
+    }
+    .appendix h3 {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      color: #333;
+      margin-bottom: 10px;
+      margin-top: 18px;
+    }
+    .appendix h3:first-of-type { margin-top: 0; }
+    .appendix p, .appendix li {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 13.5px;
+      line-height: 1.6;
+      color: #444;
+    }
+    .appendix ul { margin-left: 18px; margin-top: 6px; }
+    .appendix li { margin-bottom: 8px; }
+    .appendix a { color: #1a5f7a; }
+    .appendix table { border-collapse: collapse; width: 100%; margin-top: 6px; }
+    .appendix td { padding: 5px 8px; font-size: 13px; vertical-align: top; border-bottom: 1px solid #eee; }
+    .appendix td:first-child { color: #888; white-space: nowrap; padding-right: 16px; }
+    .review-flag {
+      display: inline-block;
+      background: #fff3cd;
+      border: 1px solid #e6c84a;
+      border-radius: 3px;
+      padding: 1px 6px;
+      font-size: 11px;
+      font-weight: 600;
+      color: #8a6d00;
+      margin-right: 6px;
+      font-family: -apple-system, sans-serif;
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- Draft Header: replace all placeholder values -->
+  <div class="draft-header">
+    <div class="label">Blog Draft</div>
+    <table>
+      <tr><td>Post</td><td>[NN] of [Total]</td></tr>
+      <tr><td>Status</td><td>DRAFT -- Pending human review before publish</td></tr>
+      <tr><td>Primary keyword</td><td>[primary keyword phrase]</td></tr>
+      <tr><td>Target reader</td><td>[one sentence description of specific reader]</td></tr>
+      <tr><td>URL slug</td><td>/[slug]</td></tr>
+      <tr><td>Word count</td><td>~[count]</td></tr>
+      <tr><td>Meta description</td><td>[meta description text] ([char count] chars)</td></tr>
+    </table>
+  </div>
+
+  <!-- Copy controls: do not modify -->
+  <div class="copy-bar">
+    <button class="copy-btn" id="copy-btn" onclick="copyArticle()">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+      </svg>
+      Copy Article
+    </button>
+    <span class="copy-hint">Paste directly into the Gutenberg editor (Ctrl+V)</span>
+  </div>
+
+  <!-- Article: replace everything inside article-content with the post HTML.
+       Use only: h1, h2, h3, p, a, strong, ul, ol, li. No classes or inline styles. -->
+  <div class="article-wrap">
+    <div class="article-content" id="article-content">
+
+      <h1>[Post Title]</h1>
+
+      <p>[Opening paragraph]</p>
+
+      <h2>[Section heading]</h2>
+
+      <p>[Body paragraph]</p>
+
+      <h2>[CTA heading]</h2>
+
+      <p>[CTA paragraph with contact link]</p>
+
+    </div><!-- /article-content -->
+  </div><!-- /article-wrap -->
+
+  <!-- Appendix: On-Page SEO -- not copied, for reference only -->
+  <div class="appendix">
+    <div class="appendix-label">On-Page SEO Summary -- Not part of post</div>
+    <table>
+      <tr><td>Title (H1)</td><td>[title text] ([char count] chars)</td></tr>
+      <tr><td>Meta description</td><td>[meta description] ([char count] chars)</td></tr>
+      <tr><td>URL slug</td><td>/[slug]</td></tr>
+      <tr><td>Primary keyword</td><td>"[keyword]" -- appears in [H1/H2/first 100 words]</td></tr>
+      <tr><td>Internal links needed</td><td>[which posts or pages to link to, and from which section]</td></tr>
+      <tr><td>External links</td><td>[sources linked in body]</td></tr>
+      <tr><td>Images needed</td><td>[image description and alt text]</td></tr>
+    </table>
+  </div>
+
+  <!-- Appendix: Human Review Notes -- not copied, for reference only -->
+  <!-- Flag types: VERIFY (factual check) / REVIEW (voice/tone) / LATER (deferred) / CONFIRM (decision needed) / CLEAR (no action) -->
+  <div class="appendix">
+    <div class="appendix-label">Human Review Notes -- Complete before publishing</div>
+    <ul>
+      <li><span class="review-flag">VERIFY</span> <strong>[Item]:</strong> [What to verify and why]</li>
+      <li><span class="review-flag">REVIEW</span> <strong>[Section]:</strong> [What to read aloud / check for voice]</li>
+      <li><span class="review-flag">LATER</span> <strong>Internal links:</strong> [Which posts need to publish before links can be added]</li>
+      <li><span class="review-flag">CONFIRM</span> <strong>CTA:</strong> [Confirm CTA or update to preferred contact/booking URL]</li>
+      <li><span class="review-flag">CLEAR</span> <strong>Compliance:</strong> No compliance requirements on file. No disclosures needed.</li>
+    </ul>
+  </div>
+
+  <!-- Appendix: Social Seeds -- not copied, feed to optsus-social-post-deriver after publish -->
+  <div class="appendix">
+    <div class="appendix-label">Social Seeds -- Feed to optsus-social-post-deriver after publish</div>
+    <ul>
+      <li>[Specific claim or insight from the post -- one sentence, standalone]</li>
+      <li>[Seed 2]</li>
+      <li>[Seed 3]</li>
+      <li>[Seed 4]</li>
+      <li>[Seed 5]</li>
+    </ul>
+  </div>
+
+</div><!-- /page -->
+
+<script>
+  function copyArticle() {
+    var btn = document.getElementById('copy-btn');
+    var articleDiv = document.getElementById('article-content');
+
+    // Select the article content exactly as a mouse selection would --
+    // this puts text/html + text/plain on the clipboard, which Gutenberg
+    // reads to build blocks directly in the visual editor.
+    var range = document.createRange();
+    range.selectNodeContents(articleDiv);
+    var sel = window.getSelection();
+    sel.removeAllRanges();
+    sel.addRange(range);
+
+    var success = false;
+    try {
+      success = document.execCommand('copy');
+    } catch (e) {}
+
+    sel.removeAllRanges();
+
+    if (success) {
+      showSuccess(btn);
+    } else {
+      alert('Copy failed. Select the article text manually and press Ctrl+C.');
+    }
+  }
+
+  function showSuccess(btn) {
+    var originalHTML = btn.innerHTML;
+    btn.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="width:15px;height:15px"><polyline points="20 6 9 17 4 12"></polyline></svg> Copied!';
+    btn.classList.add('success');
+    setTimeout(function() {
+      btn.innerHTML = originalHTML;
+      btn.classList.remove('success');
+    }, 2500);
+  }
+</script>
+
+</body>
+</html>

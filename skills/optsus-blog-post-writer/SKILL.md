@@ -279,43 +279,36 @@ Social seeds:
 
 ## Output Format
 
-```
-## [Post Title]
+Save the draft as an HTML file named `Post[NN]_[slug]_[YYYY-MM-DD].html`. The file
+opens in a browser as a local file. It contains four sections:
 
-**Primary keyword:** [keyword phrase]
-**Target reader:** [one sentence description]
-**Estimated word count:** [range]
+**1. Draft header (gray box, not part of the article)**
+Post number, status, primary keyword, target reader, URL slug, word count, and meta
+description. Visible for reference -- not copied when the user clicks the button.
 
----
+**2. Copy Article button**
+Clicking it selects and copies the article content using a DOM range selection --
+the same mechanism as a manual mouse selection. The clipboard content pastes directly
+into the Gutenberg visual editor without requiring Code Editor mode. Button turns green
+and shows a checkmark for 2.5 seconds to confirm the copy.
 
-[Full blog post draft]
+**3. Article content (the post itself)**
+Clean HTML inside a `<div id="article-content">`. Use standard tags only: `<h1>`,
+`<h2>`, `<h3>`, `<p>`, `<a href="">`, `<strong>`, `<ul>`, `<li>`. No inline styles,
+no classes, no wrapper divs inside the article. This is what gets copied.
 
----
+**4. Appendix sections (below the article, not copied)**
+Three clearly labeled sections in a visually distinct style:
+- On-Page SEO Summary (table: H1, meta description, slug, keyword placement, links needed, images)
+- Human Review Notes (bulleted, with labeled flags: VERIFY / REVIEW / LATER / CONFIRM / CLEAR)
+- Social Seeds (bulleted, 3-5 items ready for the `optsus-social-post-deriver` skill)
 
-## On-Page SEO Summary
+Use the HTML template in `references/post-template.html` as the starting point for
+every draft. The template includes the copy button JavaScript, all CSS, and placeholder
+sections. Replace placeholder content with the actual post.
 
-- Title (H1): [confirmed title]
-- Meta description: [written or flagged for author to write]
-- URL slug: [suggested slug]
-- Primary keyword placement: [confirm first 100 words, H1, at least one H2]
-- Internal links needed: [2-3 suggested topics to link to]
-- External links: [sources cited]
-- Images needed: [notes on what images would work]
-
----
-
-## Human Review Notes
-
-[Items the author needs to add, verify, or decide before publishing]
-
----
-
-## Social Seeds
-
-- [Seed 1]
-- [Seed 2]
-- [Seed 3]
-```
+**File naming:** `Post[NN]_[slug]_[YYYY-MM-DD].html`
+**Save location:** The user's private blog drafts folder for this client.
 
 ---
 
