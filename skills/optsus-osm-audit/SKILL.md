@@ -1,13 +1,6 @@
 ---
 name: optsus-osm-audit
-description: Runs an honest assessment of a business's current marketing foundation
-across five areas -- website, tracking, content, paid channels, and time/resources --
-and produces a prioritized roadmap with a clear recommendation on whether DIY or
-working with a partner is the better path. Use this when someone wants to understand
-where their marketing stands, asks "where do I start with marketing," wants to know
-if their current setup is working, or is considering buying marketing services and
-wants an honest picture first. Also use when someone asks about Optimum Sustainable
-Marketing or OSM.
+description: Runs an honest assessment of a business's current marketing foundation across five areas -- website, tracking, content, paid channels, and time/resources -- and produces a prioritized roadmap with a clear recommendation on whether DIY or working with a partner is the better path. Use this when someone wants to understand where their marketing stands, asks "where do I start with marketing," wants to know if their current setup is working, or is considering buying marketing services and wants an honest picture first. Also use when someone asks about Optimum Sustainable Marketing or OSM.
 ---
 
 # OSM Audit

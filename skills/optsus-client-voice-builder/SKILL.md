@@ -1,13 +1,6 @@
 ---
 name: optsus-client-voice-builder
-description: Builds a structured client voice profile by researching all publicly
-available sources about a person or business, drafting a profile, generating 5
-targeted interview questions, and refining the profile with the client's answers.
-Use this when someone wants to capture a specific person's or brand's voice before
-writing content, says "I need a voice profile for a client," wants to set up a
-client for content work, or is about to use optsus-blog-post-writer and does not
-yet have a voice profile. The output is a private markdown document stored locally
--- not publishable content.
+description: Builds a structured client voice profile by researching all publicly available sources about a person or business, drafting a profile, generating 5 targeted interview questions, and refining the profile with the client's answers. Use this when someone wants to capture a specific person's or brand's voice before writing content, says "I need a voice profile for a client," wants to set up a client for content work, or is about to use optsus-blog-post-writer and does not yet have a voice profile. The output is a private markdown document stored locally -- not publishable content.
 ---
 
 # Client Voice Builder

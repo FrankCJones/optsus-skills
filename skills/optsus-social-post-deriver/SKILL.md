@@ -1,13 +1,6 @@
 ---
 name: optsus-social-post-deriver
-description: Derives a batch of platform-agnostic social media posts from published
-web content -- blog posts, web pages, or YouTube videos -- and exports them as a
-CSV ready to import into a social media scheduling tool. Use this when someone
-wants to build a social media content batch, says "create social posts from my
-blog," wants to repurpose website content for social media, needs to fill a
-content calendar from existing published content, or says "schedule 100 posts"
-or similar. The source content must already be published and approved by the
-brand -- this skill does not write social posts from scratch.
+description: Derives a batch of platform-agnostic social media posts from published web content -- blog posts, web pages, or YouTube videos -- and exports them as a CSV ready to import into a social media scheduling tool. Use this when someone wants to build a social media content batch, says "create social posts from my blog," wants to repurpose website content for social media, needs to fill a content calendar from existing published content, or says "schedule 100 posts" or similar. The source content must already be published and approved by the brand -- this skill does not write social posts from scratch.
 ---
 
 # Social Post Deriver

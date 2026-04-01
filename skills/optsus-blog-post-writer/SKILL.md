@@ -1,13 +1,6 @@
 ---
 name: optsus-blog-post-writer
-description: Writes SEO-optimized blog posts that incorporate the author's real voice,
-lived experience, and specific perspective -- not generic AI-average content. Use this
-whenever someone wants to write a blog post, article, or web content piece, including
-when they say "write me a post about X," "I need content for my blog," "draft an article
-on Y," or "help me write something for my website." Also use when someone needs to answer
-a customer question in long-form, repurpose a topic for their blog, or create content
-they plan to share on social media. This skill requires a human angle -- it is not for
-bulk content generation.
+description: Writes SEO-optimized blog posts that incorporate the author's real voice, lived experience, and specific perspective -- not generic AI-average content. Use this whenever someone wants to write a blog post, article, or web content piece, including when they say "write me a post about X," "I need content for my blog," "draft an article on Y," or "help me write something for my website." Also use when someone needs to answer a customer question in long-form, repurpose a topic for their blog, or create content they plan to share on social media. This skill requires a human angle -- it is not for bulk content generation.
 ---
 
 # Blog Post Writer
