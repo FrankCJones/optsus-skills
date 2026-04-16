@@ -111,7 +111,7 @@ Write the SKILL.md using this structure, in this order:
 **Description field guidance:** The description is what determines whether Claude automatically activates the skill. Write it to be specific about contexts, not just capabilities. Include both what it does and when to use it. Err toward inclusion -- Claude tends to undertrigger skills.
 
 **Writing rules:**
-- No em-dashes anywhere. Use double hyphens (--).
+- No em-dashes or double dashes (--). Both signal AI-generated text. Use a single dash or restructure.
 - Explain the why behind instructions, not just the what.
 - Every instruction should be specific enough that two people would follow it the same way.
 - Keep the SKILL.md under 500 lines. If you are approaching that limit, move reference material into a companion file in a `references/` subdirectory and link to it.
